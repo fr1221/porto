@@ -1,0 +1,117 @@
+{
+  "profile": {
+    "name": "Fakhri Pratama",
+    "title": "Fullstack Developer",
+    "socials": [
+      {
+        "platform": "github",
+        "url": "https://github.com/fr1221"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/in/fakhri-pratama-215638355/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/fhriiprtm1/"
+      }
+    ]
+  },
+  "about": {
+    "bio": [
+      "Perjalanan saya dimulai pada tahun 2020, berawal dari hobi yang tersalurkan dengan baik saat dunia sedang mengalami pandemi. Web Development yang menjadikan saya seperti ini. Sejak saat itu, saya mendedikasikan waktu untuk mengasah kemampuan dalam menjembatani dunia desain dan teknik.",
+      "Saat ini, saya fokus membangun arsitektur backend yang efisien yang tidak hanya cepat, tetapi juga memberikan pengalaman kecepatan serving data yang memukau dan menghemat sebagian besar waktu user. Saya percaya bahwa setiap baris kode memiliiki sesuatu yang unik dan berfungsi untuk memberikan pengalaman yang lebih baik bagi pengguna.",
+      "Ketika sedang tidak di depan layar, saya adalah seorang <span class='text-accent font-medium'>filmmaker</span> dan <span class='text-accent font-medium'>photographer</span>. Hobi saya dalam editing video dan videography melengkapi sisi teknis saya dengan perspektif visual yang kreatif."
+    ]
+  },
+  "creative": [
+    {
+      "title": "Cinematic Storytelling ",
+      "category": "Videography",
+      "description": "Explorasi visual melalui teknik pengambilan gambar dan editing video untuk menciptakan narasi yang emosional."
+    },
+    {
+      "title": "Urban Photography",
+      "category": "Photography",
+      "description": "Menangkap momen-momen unik di jalanan dan arsitektur kota dengan fokus pada komposisi dan pencahayaan."
+    }
+  ],
+  "experiences": [
+    {
+      "period": "2024 — PRESENT",
+      "role": "Junior Web Developer",
+      "company": "SMKN 2 KUDUS",
+      "description": "I am a Junior Web Developer at SMKN 2 KUDUS. I am also a web developer participant on LKS SMKN 2 KUDUS.",
+      "tech": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "Laravel",
+        "MySQL"
+      ],
+      "link": "https://www.smkn2kudus.sch.id/"
+    },
+    {
+      "period": "2025",
+      "role": "DevOps Engineer",
+      "company": "SMKN 2 KUDUS",
+      "description": "Make a School Website with Laravel and Docker for SMKN 2 KUDUS, and we get a good score in the competition.",
+      "tech": [
+        "Docker",
+        "Laravel",
+        "Git",
+        "Nginx"
+      ],
+      "link": "https://www.smkn2kudus.sch.id/"
+    },
+    {
+      "period": "2026",
+      "role": "Full Stack Developer",
+      "company": "Startup Co",
+      "description": "Built and maintained multiple client-facing platforms. Integrated complex APIs and optimized database performance.",
+      "tech": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "React"
+      ],
+      "link": "#"
+    }
+  ],
+  "research": [
+    {
+      "year": "2026",
+      "title": "Pengaruh Penggunaan Sistem Operasi Open Source terhadap Kemandirian Belajar Remaja.",
+      "publisher": "Fakhri Pratama",
+      "description": "Penelitian ini berfokus pada pengaruh penggunaan sistem operasi open source terhadap kemandirian belajar remaja, dengan menelaah bagaimana kebebasan dalam memodifikasi sistem dan dukungan komunitas open source mendorong remaja untuk lebih kritis, bertanggung jawab, dan mandiri dalam proses belajar.",
+      "link": "/documents/Pengaruh Penggunaan Sistem Operasi Open Source terhadap Kemandirian Belajar Remaja.pdf"
+    }
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce Analytics Engine",
+      "description": "A high-performance dashboard for enterprise-level store management. Features real-time data streaming, predictive analytics, and automated inventory sync with 99.9% uptime.",
+      "tech": [
+        "Next.js",
+        "Trpc",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "link": "#",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "name": "AI Content Studio",
+      "description": "An AI-powered creative suite that generates multi-modal marketing assets. Optimized for speed using edge functions and vector embeddings for contextual relevance.",
+      "tech": [
+        "OpenAI API",
+        "HuggingFace",
+        "Tailwind CSS",
+        "Vercel"
+      ],
+      "link": "#",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop"
+    }
+  ]
+}
